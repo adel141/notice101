@@ -1,0 +1,7 @@
+[
+  {"id":"notice_001","category":"classes","title_en":"Live class recording available","title_bn":"লাইভ ক্লাসের রেকর্ডিং পাওয়া যাচ্ছে","body_en":"","body_bn":"","published_at":"7:00 PM","is_read":true},
+  {"id":"notice_002","category":"general","title_en":"App update available","title_bn":"অ্যাপের নতুন আপডেট এসেছে","body_en":"","body_bn":"","published_at":"5:30 PM","is_read":true},
+  {"id":"notice_003","category":"exams","title_en":"Exam reminder","title_bn":"পরীক্ষার কথা মনে করিয়ে দেওয়া হচ্ছে","body_en":"Model Test 2 starts tomorrow at 10 AM. Be ready 10 minutes early.","body_bn":"","published_at":"4:00 PM","is_read":false},
+  {"id":"notice_004","category":"general","title_en":"Holiday notice","title_bn":"ছুটির বিজ্ঞপ্তি","body_en":"","body_bn":"","published_at":"11:59 AM","is_read":true},
+  {"id":"notice_005","category":"classes","title_en":"Class rescheduled","title_bn":"ক্লাসের সময় পরিবর্তন করা হয়েছে","body_en":"","body_bn":"","published_at":"9:45 AM","is_read":false}
+]
